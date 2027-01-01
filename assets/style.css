@@ -77,6 +77,9 @@ td.act{text-align:right}
 .mods{counter-reset:m;list-style:none;padding:0;margin:0;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
 .mods li{counter-increment:m;padding:14px 16px;border:1px solid var(--gm);border-radius:12px;background:#fff}
 .mods li::before{content:"Module " counter(m);display:block;font-size:13px;color:var(--ink2);font-weight:700}
+details.faq{border-bottom:1px solid var(--gm);padding:6px 0;max-width:860px}
+details.faq summary{cursor:pointer;font-weight:700;padding:12px 0;min-height:44px;list-style-position:outside}
+details.faq p{margin:0 0 14px;color:var(--ink2)}
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
 .founder{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:center}
 .founder .logo{width:180px;height:auto;display:block}
