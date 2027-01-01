@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="logo" width="400" height="248" viewBox="0 0 200 124" role="img" aria-label="AtiRbi">
+<rect x="1.5" y="1.5" width="197" height="121" rx="14" fill="#fff" stroke="#BEC2C8" stroke-width="3"/>
+<path d="M1.5 62H198.5V108.5a14 14 0 0 1-14 14H15.5a14 14 0 0 1-14-14Z" fill="#BEC2C8"/>
+<text x="100" y="47" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="40" fill="#BEC2C8">AtiRbi</text>
+<text x="100" y="105" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="40" fill="#fff">AtiRbi</text>
+</svg>
