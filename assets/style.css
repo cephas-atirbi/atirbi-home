@@ -77,6 +77,12 @@ td.act{text-align:right}
 .mods{counter-reset:m;list-style:none;padding:0;margin:0;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
 .mods li{counter-increment:m;padding:14px 16px;border:1px solid var(--gm);border-radius:12px;background:#fff}
 .mods li::before{content:"Module " counter(m);display:block;font-size:13px;color:var(--ink2);font-weight:700}
+
+.paygrid{display:flex;flex-wrap:wrap;gap:12px}
+.paybox{display:inline-grid;gap:4px;padding:18px 22px;border:2px solid var(--g);border-radius:14px;background:#fff}
+.paybox b{font-size:28px;letter-spacing:.02em}
+.safe{padding-left:20px;margin:0}
+.safe li{margin-bottom:10px}
 details.faq{border-bottom:1px solid var(--gm);padding:6px 0;max-width:860px}
 details.faq summary{cursor:pointer;font-weight:700;padding:12px 0;min-height:44px;list-style-position:outside}
 details.faq p{margin:0 0 14px;color:var(--ink2)}
